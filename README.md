@@ -70,4 +70,4 @@ rag_qa_system/
 
 ## 📄 License
 
-This project was built for educational/internship assignment purposes.
+This project was built for educational purposes.
